@@ -1,3 +1,4 @@
+[![tests](https://github.com/leolebon/detection-anomalies-comptable/actions/workflows/tests.yml/badge.svg)](https://github.com/leolebon/detection-anomalies-comptable/actions/workflows/tests.yml)
 # Journal Entry Anomaly Detection
 
 **Flagging the journal entries an auditor should review first, in a French general ledger (FEC).**
@@ -32,8 +33,6 @@ Analysis of one synthetic year of activity: **42,467 journal entries (110,004 le
 python -m venv .venv
 .venv\Scripts\activate           # macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
-
-python -m anomalies.generate     # creates data/fec.csv and data/verite_terrain.csv
 pytest                           # runs the test suite
 ```
 
@@ -55,6 +54,15 @@ tests/             automated tests (pytest)
 ## Data
 
 All data is **synthetic**: no real company data is used. The generator injects known anomalies and keeps a separate answer key (`verite_terrain.csv`), used only to *evaluate* the detectors, never to train them. The `Utilisateur` (entered by) and `Validateur` (approved by) columns are not part of the FEC standard; they mimic the audit trail of accounting software.
+
+The `data/` folder contains ready-to-use ledgers to try the app (upload any `fec_*.csv` file), each with its answer key (`*_corrige.csv`):
+
+| File | Entries | Hidden anomalies |
+| --- | --- | --- |
+| `fec.csv` | 42,467 | 210 (demo ledger) |
+| `fec_casual.csv` | 25,600 | 126 |
+| `fec_lot_of_frauds.csv` | 17,135 | 336 |
+| `fec_without_frauds.csv` | 13,593 | 0 — every alert is a false positive |
 
 ## Tech stack
 
