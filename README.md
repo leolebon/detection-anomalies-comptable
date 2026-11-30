@@ -22,9 +22,9 @@ Analysis of one synthetic year of activity: **42,467 journal entries (110,004 le
 | 1. Synthetic data | One year of a fictional SME in FEC format, with 210 hidden anomalies of 6 types | Done |
 | 2. Exploration | Volumes, seasonality, amount distribution, who enters vs. who approves | Done |
 | 3a. Benford's law | First-digit test: chi-square and mean absolute deviation (Nigrini thresholds) | Done |
-| 3b. Audit rules | Weekend postings, round amounts, amounts just below the approval threshold, duplicate invoices, self-approval, year-end revenue entries | In progress |
-| 4. Machine learning | Unsupervised models (Isolation Forest, Local Outlier Factor, autoencoder), evaluated with precision@50 and recall@500 | To do |
-| 5. Explainability & app | SHAP explanations and a Streamlit app that exports the ranked list to Excel | To do |
+| 3b. Audit rules | Weekend postings, round amounts, amounts just below the approval threshold, duplicate invoices, self-approval, year-end revenue entries | IDone |
+| 4. Machine learning | Unsupervised models (Isolation Forest, Local Outlier Factor, autoencoder), evaluated with precision@50 and recall@500 | Done |
+| 5. Explainability & app | SHAP explanations and a Streamlit app that exports the ranked list to Excel | Done |
 
 ## Quick start
 
