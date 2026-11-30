@@ -7,9 +7,6 @@ de variables numériques : une ligne par écriture, une colonne par variable.
 
 Chaque fonction prend `ecritures` et renvoie une Series numérique de même
 index (sauf `journaux`, qui renvoie plusieurs colonnes).
-
-Ta mission : remplacer chaque `raise NotImplementedError` par ton code.
-Vérifie ton travail avec :   pytest tests/test_features.py -v
 """
 
 from __future__ import annotations

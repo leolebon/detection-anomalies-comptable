@@ -6,9 +6,6 @@ par anomalies.ecritures.resumer_ecritures) et renvoie une Series de booléens,
 de même index : True = l'écriture déclenche une alerte.
 
 Une règle doit tenir en 1 à 5 lignes de pandas, sans boucle `for`.
-
-Ta mission : remplacer chaque `raise NotImplementedError` par ton code.
-Vérifie ton travail avec :   pytest tests/test_rules.py -v
 """
 
 from __future__ import annotations

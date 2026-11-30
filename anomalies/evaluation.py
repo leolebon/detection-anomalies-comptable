@@ -9,9 +9,6 @@ les premières. Les bonnes questions sont donc :
                   sont de vraies anomalies ?
   - rappel@k    : quelle part de TOUTES les anomalies se trouve dans
                   les k premières ?
-
-Ta mission : remplacer chaque `raise NotImplementedError` par ton code.
-Vérifie ton travail avec :   pytest tests/test_evaluation.py -v
 """
 
 from __future__ import annotations
