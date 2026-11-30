@@ -9,9 +9,6 @@ et 9 dans moins de 5 % des cas. C'est la loi de Benford :
 
 Quand quelqu'un invente des montants, il a tendance à s'en écarter.
 Les auditeurs utilisent donc ce test pour repérer des populations suspectes.
-
-Ta mission : remplacer chaque `raise NotImplementedError` par ton code.
-Vérifie ton travail avec :   pytest tests/test_benford.py -v
 """
 
 from __future__ import annotations
