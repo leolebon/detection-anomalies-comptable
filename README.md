@@ -62,8 +62,7 @@ Python, pandas, NumPy, SciPy, scikit-learn, pytest, Jupyter — Streamlit and SH
 
 ## Acknowledgements
 
-The synthetic data generator and test scaffolding were set up with the help of an AI assistant. The exploration, the audit tests and their analysis are my own work.
-
+The synthetic data generator and test scaffolding were set up with the help of an AI assistant. The exploration, the application, the audit tests and their analysis are my own work.
 ---
 
 ### En français
